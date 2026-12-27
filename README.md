@@ -44,7 +44,8 @@
 | [`episodes/`](episodes/) | `arc_01_ep001_030`–`arc_04_ep081_100` (`100` eps: `4` `_arc_info.md`, `15` `seq_*/_seq_info.md`, `ep_001_पहला_झटका.md`); `arc_05+` (`ep_101–450+`) scaffolded after Arc 4 |
 | [`reference_docs/pocketfm_bin_dhadkan_ka_aashiq_contest_brief.md`](reference_docs/pocketfm_bin_dhadkan_ka_aashiq_contest_brief.md) | Distilled 15-page contest framework + Pocket FM / Sherpa rules cross-check |
 | [`reference_docs/cmt_100h_playbook_survival.md`](reference_docs/cmt_100h_playbook_survival.md) | Distilled 28-page 100-hour retention & villain-chain playbook |
-| [`scripts/count_words.ps1`](scripts/count_words.ps1) | Phase 5 Automated Verification Gate (pure/total words, 3 scenes, SFX/Clock/English/Meta/simile checks) |
+| [`reference_docs/source_originals/`](reference_docs/source_originals/) | Original contest PDFs (`Resources` + `100h deck`), original `workspace_tree.md`, and raw `ep1_original_source.md` |
+| [`scripts/count_words.ps1`](scripts/count_words.ps1) | Phase 5 Automated Verification Gate (`pwsh` on Mac/Linux, PowerShell 5.1 on Windows) |
 
 ---
 
